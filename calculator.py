@@ -8,3 +8,6 @@ def divide(a, b):
         raise ValueError("Cannot divide by zero")
 
     return a / b
+
+def average(numbers):
+    return sum(numbers) / len(numbers)
